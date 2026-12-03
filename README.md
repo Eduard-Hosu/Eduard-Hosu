@@ -19,3 +19,5 @@ I started in web development, building back-end systems and client websites, the
 - **Systems:** C, C++, Bash, Unix
 - **Front end:** React, Vite, Tailwind, JavaScript, HTML, CSS
 - **Data & tools:** PostgreSQL, MySQL, Docker, Git, CI, Playwright
+
+Not on the list? The right tool matters more to me than my favourite one, and I'm always happy to learn something new.
